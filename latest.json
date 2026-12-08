@@ -1,15 +1,23 @@
 {
-  "version": "0.3.51",
-  "notes": "Setup installs and updates itself; portable runs from any folder without installing.\n\nChanges since v0.3.50:\n- Bump to 0.3.51 for the charge-history release.\n- Keep a charge on the right device and show the latest numbers on the dashboard.",
-  "pub_date": "2026-10-25T09:29:49.239Z",
+  "version": "0.5.0",
+  "notes": "Setup installs and updates itself; portable runs from any folder without installing.\nEach file is listed with its SHA-256 in SHA256SUMS-x64.txt / SHA256SUMS-arm64.txt.\n\nChanges since v0.3.51:\n- serde_json 1.0.157 and cookie 0.18.3 for new advisories\n- 0.5.0\n- A device the learner stopped touching can be tried again\n- Turn shared learned devices into catalog proposals\n- Show what the assistant knows about each device\n- Close the risks the assistant phases left open\n- Product pictures lose their white background\n- Learn a battery byte by watching it\n- Judge each level by what it does\n- Replay device reports in tests\n- A borrowed vendor ID needs the strings to agree\n- Generic Windows class names and the Bluetooth driver vendor are no brand\n- docs: 0.5 assistant plan and gap audit\n- Frameless window, thumbnail-only auto pictures, honest battery readings\n- e2e: debug builds pass WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS to WebView2\n- CI: url 2.5.9 for RUSTSEC-2026-0592; CodeQL checks findings without upload\n- Mouse settings come back after a timed-out feature lookup\n- CI: run the e2e driver without elevation\n- CI: take the WebView2 version from the runtime on disk\n- CI: show WebView2 processes and app output when the smoke test fails\n- CI: print evidence when the e2e smoke test fails\n- CI: match msedgedriver to WebView2, let CodeQL read the run\n- 0.4.0: security and development plan",
+  "pub_date": "2026-12-08T13:54:52.659Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WktuYkV6aUROaGp1Uis3b2dCbStLNVVpcitTUG1hT3BHZ1F4Z21OREFTZlA1NTgza0RUTTRsbGVXVHZlLy84S2k5eUpzZVRpVFY5cnlsVkRQTmN0RkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTIwNTgzCWZpbGU6QmF0dGVyeSBIdWJfMC4zLjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNTEKd2xNak1XSDBzVnBwYUxxcklnK1g0YTRHV0pIenFoYUN0ZGhVRG5SdHhhdEJzMDFIWlVPajVwZHVqUFgwNHBrNEZkV1RObEprWkJvSFlZd0dyWFVrREE9PQo=",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.3.51/Battery.Hub_0.3.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkRwbW5UcjNuVGsxVFIyOXo3Q25BS2tLUTNXYVJHdnpKRlpsa0x5MVhUZ0tQb1lNb2U1em1Ha2FtUnFKS2xGOURuaFRBSlo4N2tBSkZKaHZkdlhEdXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM3NjM5CWZpbGU6QmF0dGVyeSBIdWJfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wClRwUjNoZXlEOWhnNGxpTXhHZFAxZnd5QzdFM2dCam5RZlk2NmVQR2REbS9xNjdYdFlvZXlyY1Q5ZlliQlJZQWh2UU5UOVBsZ003WmROUlB1TGo2NENRPT0K",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.0/Battery.Hub_0.5.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WktuYkV6aUROaGp1Uis3b2dCbStLNVVpcitTUG1hT3BHZ1F4Z21OREFTZlA1NTgza0RUTTRsbGVXVHZlLy84S2k5eUpzZVRpVFY5cnlsVkRQTmN0RkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTIwNTgzCWZpbGU6QmF0dGVyeSBIdWJfMC4zLjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNTEKd2xNak1XSDBzVnBwYUxxcklnK1g0YTRHV0pIenFoYUN0ZGhVRG5SdHhhdEJzMDFIWlVPajVwZHVqUFgwNHBrNEZkV1RObEprWkJvSFlZd0dyWFVrREE9PQo=",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.3.51/Battery.Hub_0.3.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkRwbW5UcjNuVGsxVFIyOXo3Q25BS2tLUTNXYVJHdnpKRlpsa0x5MVhUZ0tQb1lNb2U1em1Ha2FtUnFKS2xGOURuaFRBSlo4N2tBSkZKaHZkdlhEdXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM3NjM5CWZpbGU6QmF0dGVyeSBIdWJfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wClRwUjNoZXlEOWhnNGxpTXhHZFAxZnd5QzdFM2dCam5RZlk2NmVQR2REbS9xNjdYdFlvZXlyY1Q5ZlliQlJZQWh2UU5UOVBsZ003WmROUlB1TGo2NENRPT0K",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.0/Battery.Hub_0.5.0_x64-setup.exe"
+    },
+    "windows-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wks1b2VmNnV1Tk0yY0V2bzQ3V2RaZzZvellweVJDL25TaVZVWTdpOTBkME1ZMlh2YU9kWGxBUEh3cVRqaVBsNjVNY2JWcVIzT2FPcHlKNHlYN1RLcFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4MDg4CWZpbGU6QmF0dGVyeSBIdWJfMC41LjBfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKSFpKRmdyWlV4U0lzMWhnYit2RnluS2NvZHNqK2JBek80NlZ3d2lrU1ZYNkFhNTd6R1ZNLzZza0haeEZhVUxGekxoS1ZqRVlaYlR5b1Z3cjAvdEZGRHc9PQo=",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.0/Battery.Hub_0.5.0_arm64-setup.exe"
+    },
+    "windows-aarch64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wks1b2VmNnV1Tk0yY0V2bzQ3V2RaZzZvellweVJDL25TaVZVWTdpOTBkME1ZMlh2YU9kWGxBUEh3cVRqaVBsNjVNY2JWcVIzT2FPcHlKNHlYN1RLcFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM4MDg4CWZpbGU6QmF0dGVyeSBIdWJfMC41LjBfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKSFpKRmdyWlV4U0lzMWhnYit2RnluS2NvZHNqK2JBek80NlZ3d2lrU1ZYNkFhNTd6R1ZNLzZza0haeEZhVUxGekxoS1ZqRVlaYlR5b1Z3cjAvdEZGRHc9PQo=",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.0/Battery.Hub_0.5.0_arm64-setup.exe"
     }
   }
 }

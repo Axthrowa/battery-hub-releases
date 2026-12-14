@@ -1,23 +1,23 @@
 {
-  "version": "0.5.4",
-  "notes": "Setup installs and updates itself; portable runs from any folder without installing.\nEach file is listed with its SHA-256 in SHA256SUMS-x64.txt / SHA256SUMS-arm64.txt.\n\nChanges since v0.5.3:\n- Release: build cargo-cyclonedx from source\n- Crop preview takes only a blob: address\n- CodeQL step prints where each finding's data comes from\n- HUD colour: store the parsed colour, not the input's text\n- 0.5.4\n- Product pictures download at runtime; 13 new brands; device protocol notes\n- Download catalog pictures at run time; bundle only the user's own devices\n- HUD fits its rows and takes a colour; poll and tray card cost less",
-  "pub_date": "2026-12-14T11:36:38.238Z",
+  "version": "0.5.5",
+  "notes": "Setup installs and updates itself; portable runs from any folder without installing.\nEach file is listed with its SHA-256 in SHA256SUMS-x64.txt / SHA256SUMS-arm64.txt.\n\nChanges since v0.5.4:\n- 0.5.5\n- Headset EQ: the ten custom bands are always there to shape\n- HUD opens from settings without freezing; its pictures open device settings\n- Razer headset settings for every Razer headset, probed per device\n- Razer BlackShark V2 HyperSpeed: equalizer, sidetone and auto off",
+  "pub_date": "2026-12-14T14:07:44.981Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk5UcjNpbTFTQnVWN0JieHdFTUg5SktnN0NNeW1raU8yMGtSSUZubzJtTStvbUEyanYxcVhtVTRaQS9lRTQyLzRtMXlQRzlSeDFOYnJoTmkrQzJtSndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ3NDQyCWZpbGU6QmF0dGVyeSBIdWJfMC41LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40CkJoQTJFT28zOXpZYlFEZkN1R0ZScnZnQ1hvNXhmeE9aVmkwRXE2UTlqV3JuK1BVVmNFUkN3azk3ckZsczJsd2pXZTRMRG9hSVRFalZJVllUZFJ6Y0NnPT0K",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.4/Battery.Hub_0.5.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk5VUkJEUERaZ3FNYjc2SFZvVkxib2oxUWxBMHpkSkxvQU0wN3UrM1dRV3hJemhHVzlvT2NWczhMWi9BOWtvcE84ZlFWV0JEUDZGNEFXRjZoK29qeGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NjQ3CWZpbGU6QmF0dGVyeSBIdWJfMC41LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41CkNMaFZJVTNQQWZMM2lrYy9ab2ZDSlBBMWR1YWdtbzhEa1NUdmFiekpBSFJubmw5RkZpMGphRmZyY0pEeVlNMnl4RHorZGR5Ris2cTMremNneTl3bUF3PT0K",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.5/Battery.Hub_0.5.5_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk5UcjNpbTFTQnVWN0JieHdFTUg5SktnN0NNeW1raU8yMGtSSUZubzJtTStvbUEyanYxcVhtVTRaQS9lRTQyLzRtMXlQRzlSeDFOYnJoTmkrQzJtSndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ3NDQyCWZpbGU6QmF0dGVyeSBIdWJfMC41LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40CkJoQTJFT28zOXpZYlFEZkN1R0ZScnZnQ1hvNXhmeE9aVmkwRXE2UTlqV3JuK1BVVmNFUkN3azk3ckZsczJsd2pXZTRMRG9hSVRFalZJVllUZFJ6Y0NnPT0K",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.4/Battery.Hub_0.5.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk5VUkJEUERaZ3FNYjc2SFZvVkxib2oxUWxBMHpkSkxvQU0wN3UrM1dRV3hJemhHVzlvT2NWczhMWi9BOWtvcE84ZlFWV0JEUDZGNEFXRjZoK29qeGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2NjQ3CWZpbGU6QmF0dGVyeSBIdWJfMC41LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41CkNMaFZJVTNQQWZMM2lrYy9ab2ZDSlBBMWR1YWdtbzhEa1NUdmFiekpBSFJubmw5RkZpMGphRmZyY0pEeVlNMnl4RHorZGR5Ris2cTMremNneTl3bUF3PT0K",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.5/Battery.Hub_0.5.5_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkV6R0k5bE1kUnZzMWFGT1VDZDkyTjdpTlVTSU1RSG0yVUE5Q04rcXVuTzhCSkZJbDNFUzJVdWlHQlM5UXlvMW93Z3pBSktLeTl6RklyTGhCMmdlQXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ4MTk1CWZpbGU6QmF0dGVyeSBIdWJfMC41LjRfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQKcDV5Wm9CUUtCbC91OTBKMUovd0pUMkFkSnZkcC9xRjZvOS9INGFCTmdvWnA3QjdocWtUK2pqU1hBNzJ6cGwwMTRJZUZXM3dhRDFRNDJoNXBYb0tvQ0E9PQo=",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.4/Battery.Hub_0.5.4_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WklXQ1QxcGMvTmE2UVdScE1sT2FZOWp3TGZlaEljdTZqSGNNR1haMnFwNnQ2UHhNQTlORVN1LzEzaitjWGJDdzRmbmk4WjZXNTltNDFPNExTT0UvMGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3MjYyCWZpbGU6QmF0dGVyeSBIdWJfMC41LjVfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjUKYlBId2tlc3NGa21vYkhyYlpYT2dhay9FOUJNRm5HNmRCUGJqbDJ1S3E3VmRMOHhxKzZUZGtlTzFuOXNqMzBWY1BNRnJRTlNZK3plSDFPdzRISW5PQ3c9PQo=",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.5/Battery.Hub_0.5.5_arm64-setup.exe"
     },
     "windows-aarch64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkV6R0k5bE1kUnZzMWFGT1VDZDkyTjdpTlVTSU1RSG0yVUE5Q04rcXVuTzhCSkZJbDNFUzJVdWlHQlM5UXlvMW93Z3pBSktLeTl6RklyTGhCMmdlQXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ4MTk1CWZpbGU6QmF0dGVyeSBIdWJfMC41LjRfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjQKcDV5Wm9CUUtCbC91OTBKMUovd0pUMkFkSnZkcC9xRjZvOS9INGFCTmdvWnA3QjdocWtUK2pqU1hBNzJ6cGwwMTRJZUZXM3dhRDFRNDJoNXBYb0tvQ0E9PQo=",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.4/Battery.Hub_0.5.4_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WklXQ1QxcGMvTmE2UVdScE1sT2FZOWp3TGZlaEljdTZqSGNNR1haMnFwNnQ2UHhNQTlORVN1LzEzaitjWGJDdzRmbmk4WjZXNTltNDFPNExTT0UvMGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3MjYyCWZpbGU6QmF0dGVyeSBIdWJfMC41LjVfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjUKYlBId2tlc3NGa21vYkhyYlpYT2dhay9FOUJNRm5HNmRCUGJqbDJ1S3E3VmRMOHhxKzZUZGtlTzFuOXNqMzBWY1BNRnJRTlNZK3plSDFPdzRISW5PQ3c9PQo=",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.5/Battery.Hub_0.5.5_arm64-setup.exe"
     }
   }
 }

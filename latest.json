@@ -1,23 +1,23 @@
 {
-  "version": "0.5.8",
-  "notes": "Setup installs and updates itself; portable runs from any folder without installing.\nEach file is listed with its SHA-256 in SHA256SUMS-x64.txt / SHA256SUMS-arm64.txt.\n\nChanges since v0.5.7:\n- 0.5.8\n- Firmware updates through the vendor's app; HUD picture opens settings",
-  "pub_date": "2026-12-15T08:07:26.558Z",
+  "version": "0.5.9",
+  "notes": "Setup installs and updates itself; portable runs from any folder without installing.\nEach file is listed with its SHA-256 in SHA256SUMS-x64.txt / SHA256SUMS-arm64.txt.\n\nChanges since v0.5.8:\n- 0.5.9\n- HUD: show devices one at a time; charging fill climbs\n- Audit fixes: settings open from tray, safe backup restore, vendor-app gate",
+  "pub_date": "2026-12-15T13:23:23.340Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk1sZHBUSkg2Ny9HejNDekJFR2xxUElpczFPb2RwMlZaMktWTHVMWTlqSERvY0JMb2M1WE4rcTU1THFaa0E1SjdhQlVJMWpvSWJ5NUprSzc5OEF2WXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxNDY3CWZpbGU6QmF0dGVyeSBIdWJfMC41LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44Cmppb0kwTGtiQisvOTNYaEErQTlVeFFYT0hKVi9BYXBqdzBxZ3VmT016c0tZNnp1YSsvQi9GT1NybCtFTnpKbUFHZnM0aURvd1Q4Q2lBTEw2OGVOeEN3PT0K",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.8/Battery.Hub_0.5.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk51WnJNb1ErWmxoNWxHY1JqV0lkb0pSUzM4WGQ4WFBzSnZDV0xxYmNmTVNMOVpsR2dRQXZEMjM4Q1ZFd0pXK3J3dGlIVnF4TThUNWs3NkovYzc2bndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQwMzc3CWZpbGU6QmF0dGVyeSBIdWJfMC41LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45CmJ4UkN3a2ZUaCtzTU02K2dCbTFsZ2NjUTZseUx4VVFGUFZvNG5sRDZmQWJETjFtZ0dncklFSWJCQkEraXdzUEFYb2pTdVljOURqWmgyOHR5TEFpT0FnPT0K",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.9/Battery.Hub_0.5.9_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk1sZHBUSkg2Ny9HejNDekJFR2xxUElpczFPb2RwMlZaMktWTHVMWTlqSERvY0JMb2M1WE4rcTU1THFaa0E1SjdhQlVJMWpvSWJ5NUprSzc5OEF2WXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxNDY3CWZpbGU6QmF0dGVyeSBIdWJfMC41LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS44Cmppb0kwTGtiQisvOTNYaEErQTlVeFFYT0hKVi9BYXBqdzBxZ3VmT016c0tZNnp1YSsvQi9GT1NybCtFTnpKbUFHZnM0aURvd1Q4Q2lBTEw2OGVOeEN3PT0K",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.8/Battery.Hub_0.5.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4Wk51WnJNb1ErWmxoNWxHY1JqV0lkb0pSUzM4WGQ4WFBzSnZDV0xxYmNmTVNMOVpsR2dRQXZEMjM4Q1ZFd0pXK3J3dGlIVnF4TThUNWs3NkovYzc2bndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQwMzc3CWZpbGU6QmF0dGVyeSBIdWJfMC41LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS45CmJ4UkN3a2ZUaCtzTU02K2dCbTFsZ2NjUTZseUx4VVFGUFZvNG5sRDZmQWJETjFtZ0dncklFSWJCQkEraXdzUEFYb2pTdVljOURqWmgyOHR5TEFpT0FnPT0K",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.9/Battery.Hub_0.5.9_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkQ3SmZqUHM2cjlXcDQyZW1Gd0dJc1ZObGgzZFBiZkJoWDlEQ0dTRFBmbmEyRm0yOG95am80NU5PNEZqS1RPbVBYN0hnY2ZUays3bFpkV29yWEtkUFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIyMDQ0CWZpbGU6QmF0dGVyeSBIdWJfMC41LjhfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjgKdzZTZ0JyMi9OWU5kT1JOR1FYRzF4ay9nZ3JabFZ2Ty8zUjY4VEtjN08yYkVLTks5SFZHaXlPRFZkNXpqMUxyR1BaMWdqMEQ3RDEwejVYM01TVHJ4QXc9PQo=",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.8/Battery.Hub_0.5.8_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkNQdHJMTjl3U1ZEN1c5TjNRc0NLR0M5ZC9JSnZFWmR5NWNKLzhyK2tLWi8wcDZKV0tLU0dRcUlLZGZPcmloZ2JydTB5bTRQNUVhOU5UVXA5Y0o4eFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQxMDAwCWZpbGU6QmF0dGVyeSBIdWJfMC41LjlfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjkKQVAxMGNvZHJlZDRQWldoUmhlNmVPcGxxM0h0cG9JdnRpVTFIUWhPNFZhYkNWUllGblB1aGxJb21pTE5nazZVV2lRcTcyRkY2UDNSZWF3QkZBSk5RQWc9PQo=",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.9/Battery.Hub_0.5.9_arm64-setup.exe"
     },
     "windows-aarch64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkQ3SmZqUHM2cjlXcDQyZW1Gd0dJc1ZObGgzZFBiZkJoWDlEQ0dTRFBmbmEyRm0yOG95am80NU5PNEZqS1RPbVBYN0hnY2ZUays3bFpkV29yWEtkUFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIyMDQ0CWZpbGU6QmF0dGVyeSBIdWJfMC41LjhfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjgKdzZTZ0JyMi9OWU5kT1JOR1FYRzF4ay9nZ3JabFZ2Ty8zUjY4VEtjN08yYkVLTks5SFZHaXlPRFZkNXpqMUxyR1BaMWdqMEQ3RDEwejVYM01TVHJ4QXc9PQo=",
-      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.8/Battery.Hub_0.5.8_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ2R5OXhzYXE4WkNQdHJMTjl3U1ZEN1c5TjNRc0NLR0M5ZC9JSnZFWmR5NWNKLzhyK2tLWi8wcDZKV0tLU0dRcUlLZGZPcmloZ2JydTB5bTRQNUVhOU5UVXA5Y0o4eFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQxMDAwCWZpbGU6QmF0dGVyeSBIdWJfMC41LjlfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjkKQVAxMGNvZHJlZDRQWldoUmhlNmVPcGxxM0h0cG9JdnRpVTFIUWhPNFZhYkNWUllGblB1aGxJb21pTE5nazZVV2lRcTcyRkY2UDNSZWF3QkZBSk5RQWc9PQo=",
+      "url": "https://github.com/Axthrowa/battery-hub-releases/releases/download/v0.5.9/Battery.Hub_0.5.9_arm64-setup.exe"
     }
   }
 }
